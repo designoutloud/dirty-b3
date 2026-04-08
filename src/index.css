@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background-color: #0f172a; /* This is a dark slate color */
+  overflow: hidden; /* Prevents scrollbars during the visualization */
+}
